@@ -1,0 +1,6 @@
+{
+  "name": "PageCraft Studio",
+  "description": "Private Elementor-style landing page builder with custom images, buttons, and Facebook Pixel tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
